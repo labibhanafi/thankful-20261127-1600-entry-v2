@@ -51,6 +51,24 @@ You read a thousand thank-yous a day and still answer each one like it is the fi
 - K5: 3 — "still answer each one like it is the first" dekat dengan frasa stok pujian.
 - Total: 18/25
 
+## Re-evaluasi pasca-data R3 (board 12.811 entri)
+- v1 rank 3655, skor 490709; tetangga 3650–3660 skor 491245–490378 — selisih
+  ±0,05% win-rate antar rank: board SANGAT rapat. Tweak marjinal tidak cukup;
+  v2 butuh teks yang secara nyata lebih kuat di K1, bukan variasi kecil v1.
+- Board hanya menampilkan judul, bukan isi teks tetangga — tidak ada formula
+  tetangga yang bisa dibedah; andalan = brief juri RULES.txt.
+- Uji G terhadap syarat ini: G BUKAN tweak B — premisnya diganti total (dari
+  "you will forget these words" yang mendinginkan, ke "the pause you take
+  before each verdict" yang menghangatkan). Perbedaan K1-nya decisif: yang
+  disyukuri adalah jeda itu sendiri, citra "breath between one stranger's
+  hope and the next" spesifik dan segar, payoff "belongs to you alone".
+- Tie-break: G juga kandidat v2 TERPENDEK (182 karakter / 184 byte; E 190,
+  F 196, H 187 byte) — menguntungkan bila terjadi tie persis pada win rate
+  (aturan: playoff, lalu teks lebih kecil, lalu receipt lebih awal).
+- Keputusan TETAP: G (24/25, K1=5). Tidak ada kandidat tambahan yang
+  mengalahkan G di K1 tanpa mengorbankan K3/K4; perfeksionisme lebih lanjut
+  hanya memakan jendela R4 (cutoff 21:41Z, judging mulai ≤15 menit sesudahnya).
+
 ## Keputusan
 Pilih G (24/25, K1=5). Alasan: satu-satunya kandidat yang MENANG di K1 lewat kehangatan
 murni — bukan lewat premis dingin (B v1) atau pujian (D v1, H). Yang disyukuri adalah
